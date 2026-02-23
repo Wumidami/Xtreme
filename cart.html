@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shopping Cart - Xtreme Deals">
+    <title>Shopping Cart - Xtreme Deals</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="https://images.unsplash.com/photo-1520507999571-b02419a41367?w=50&h=50&fit=crop" alt="Xtreme Logo" class="logo-img" style="border-radius: 50%; width: 40px; height: 40px;">
+                <span>Xtreme Deals</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#testimonials">Testimonials</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="index.html#deals">Xtreme Deals</a></li>
+                <li><a href="cart.html" class="cart-link active"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Page -->
+    <section class="cart-page">
+        <div class="container">
+            <h1>Shopping Cart</h1>
+            
+            <div class="cart-content">
+                <!-- Cart Items Section -->
+                <div class="cart-items-section">
+                    <h2>Order Summary</h2>
+                    <div id="cartItemsContainer" class="cart-items-container">
+                        <!-- Items will be loaded here by JavaScript -->
+                        <p class="empty-cart-message">Your cart is empty. <a href="index.html#deals">Continue Shopping</a></p>
+                    </div>
+                </div>
+
+                <!-- Cart Summary Section -->
+                <div class="cart-summary">
+                    <h2>Price Details</h2>
+                    <div class="summary-item">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">₦0</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Shipping:</span>
+                        <span id="shipping">₦0</span>
+                    </div>
+                    <div class="summary-item tax">
+                        <span>Tax (5%):</span>
+                        <span id="tax">₦0</span>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span id="total">₦0</span>
+                    </div>
+
+                    <div class="payment-methods">
+                        <h3>Payment Method</h3>
+                        
+                        <button class="payment-btn paystack-btn" id="paystackBtn">
+                            <i class="fas fa-credit-card"></i> Pay with Paystack
+                        </button>
+
+                        <button class="payment-btn whatsapp-btn" id="whatsappBtn">
+                            <i class="fab fa-whatsapp"></i> Pay via WhatsApp
+                        </button>
+
+                        <button class="payment-btn flutterwave-btn" id="flutterwaveBtn">
+                            <i class="fas fa-money-bill"></i> Pay with Flutterwave
+                        </button>
+                    </div>
+
+                    <a href="index.html#deals" class="continue-shopping-btn">
+                        <i class="fas fa-arrow-left"></i> Continue Shopping
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Cart Icon -->
+    <div class="floating-cart" id="floatingCart">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="float-cart-count">0</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
